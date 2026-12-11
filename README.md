@@ -67,3 +67,5 @@ To utilize all standardized data and assets in a simulation, check out our [demo
 - The vehicle models used in this repository were taken from public sources under the creative commons license and converted to the ASAM OpenMATERIAL 3D geometry format by https://github.com/bounverif/openx-assets.
 We enhanced the models and added a comprehensive material mapping. Each asset contains authorship and copyright information in the metadata.
 - The OpenDRIVE data was created with the [blender-driving-scenario-creator](https://github.com/johschmitz/blender-driving-scenario-creator).
+- Many textures of the environment models are taken from [ambientCG](https://ambientcg.com) and [Poly Haven](https://polyhaven.com) under the CC0 license.
+The `TEXTURE_CREDITS.md` file in each environment folder lists the individual sources and authors, e.g. for [german_highway_short](models/environments/german_highway_short/TEXTURE_CREDITS.md).
