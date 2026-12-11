@@ -3031,7 +3031,8 @@
 			}
 		},
 		{
-			"alphaMode":"BLEND",
+			"alphaCutoff":0.5,
+			"alphaMode":"MASK",
 			"doubleSided":true,
 			"name":"Vegetation_Tree_Leaves",
 			"normalTexture":{
