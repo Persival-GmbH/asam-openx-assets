@@ -9,7 +9,7 @@ on:
 jobs:
   build_qc_framework:
     name: Build ASAM QC Framework
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Cache QC Framework
@@ -43,7 +43,7 @@ jobs:
 
   build_qc_openmaterial_3d:
     name: Build ASAM QC OpenMATERIAL 3D
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Cache QC OpenMATERIAL 3D
@@ -72,7 +72,7 @@ jobs:
 
 
   asam_qc_opendrive_openscenarioxml:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build_qc_framework
     env:
       CI_COMMIT_REF_NAME: ${{ github.head_ref }}
@@ -113,7 +113,7 @@ jobs:
           done
 
   asam_qc_openmaterial_3d:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs:
       - build_qc_framework
       - build_qc_openmaterial_3d
