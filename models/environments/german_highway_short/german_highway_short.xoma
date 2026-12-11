@@ -16,8 +16,8 @@
         "objectClass": "environment",
         "animated": false,
         "pbrMaterialWorkflow": "metallic",
-        "triangleCount": 5046589,
-        "meshCount": 157,
+        "triangleCount": 4949666,
+        "meshCount": 156,
         "textureResolutions": ["1K"],
         "normalMapFormat": "OpenGL",
         "boundingBox": {
