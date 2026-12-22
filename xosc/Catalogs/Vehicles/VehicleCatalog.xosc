@@ -8,8 +8,8 @@
     <Catalog name="VehicleCatalog">
         <Vehicle name="volvo_v60_polestar_2013" vehicleCategory="car" mass="1950" model3d="../models/vehicles/volvo_v60_polestar_2013/volvo_v60_polestar_2013.xoma">
 			<BoundingBox>
-				<Center x="1.4075" y="0.000" z="0.747"/>
-				<Dimensions length="4.674" width="2.085" height="1.494"/>
+				<Center x="1.4057" y="0.000" z="0.747"/>
+				<Dimensions length="4.671" width="2.085" height="1.494"/>
 			</BoundingBox>
 			<Performance maxSpeed="69.0" maxDeceleration="8.5" maxAcceleration="6.0"/>
 			<Axles>
@@ -19,13 +19,13 @@
 			<Properties>
                 <Property name="model_id" value="4"/>
                 <!-- Scale modes: None, BBToModel, ModelToBB -->
-                <Property name="scaleMode" value="ModelToBB"/>
+                <Property name="scaleMode" value="None"/>
             </Properties>
 		</Vehicle>
 		<Vehicle name="dacia_duster_2010" vehicleCategory="car" mass="1400" model3d="../models/vehicles/dacia_duster_2010/dacia_duster_2010.xoma">
 			<BoundingBox>
-				<Center x="1.3424" y="0.000" z="0.841"/>
-				<Dimensions length="4.322" width="2.002" height="1.682"/>
+				<Center x="1.3358" y="0.000" z="0.841"/>
+				<Dimensions length="4.308" width="2.002" height="1.682"/>
 			</BoundingBox>
 			<Performance maxSpeed="47.0" maxDeceleration="7.5" maxAcceleration="3.0"/>
 			<Axles>
@@ -35,7 +35,7 @@
 			<Properties>
                 <Property name="model_id" value="5"/>
                 <!-- Scale modes: None, BBToModel, ModelToBB -->
-                <Property name="scaleMode" value="ModelToBB"/>
+                <Property name="scaleMode" value="None"/>
             </Properties>
 		</Vehicle>
 		<Vehicle name="fiat_ducato_2014" vehicleCategory="car" mass="1950" model3d="../models/vehicles/fiat_ducato_2014/fiat_ducato_2014.xoma">
@@ -51,7 +51,7 @@
 			<Properties>
                 <Property name="model_id" value="6"/>
                 <!-- Scale modes: None, BBToModel, ModelToBB -->
-                <Property name="scaleMode" value="ModelToBB"/>
+                <Property name="scaleMode" value="None"/>
             </Properties>
 		</Vehicle>
 		<Vehicle name="audi_tt_2014_roadster" vehicleCategory="car" mass="1550" model3d="../models/vehicles/audi_tt_2014_roadster/audi_tt_2014_roadster.xoma">
@@ -67,7 +67,7 @@
 			<Properties>
                 <Property name="model_id" value="8"/>
                 <!-- Scale modes: None, BBToModel, ModelToBB -->
-                <Property name="scaleMode" value="ModelToBB"/>
+                <Property name="scaleMode" value="None"/>
             </Properties>
 		</Vehicle>
 		<Vehicle name="gmc_hummer_2021_pickup" vehicleCategory="truck" mass="4500" model3d="../models/vehicles/gmc_hummer_2021_pickup/gmc_hummer_2021_pickup.xoma">
@@ -83,13 +83,13 @@
 			<Properties>
                 <Property name="model_id" value="10"/>
                 <!-- Scale modes: None, BBToModel, ModelToBB -->
-                <Property name="scaleMode" value="ModelToBB"/>
+                <Property name="scaleMode" value="None"/>
             </Properties>
 		</Vehicle>
 		<Vehicle name="hyundai_tucson_2015" vehicleCategory="car" mass="1650" model3d="../models/vehicles/hyundai_tucson_2015/hyundai_tucson_2015.xoma">
 			<BoundingBox>
-				<Center x="1.3888" y="0.000" z="0.830"/>
-				<Dimensions length="4.532" width="2.080" height="1.661"/>
+				<Center x="1.3904" y="0.000" z="0.830"/>
+				<Dimensions length="4.536" width="2.080" height="1.661"/>
 			</BoundingBox>
 			<Performance maxSpeed="50.0" maxDeceleration="8.0" maxAcceleration="3.5"/>
 			<Axles>
@@ -99,13 +99,13 @@
 			<Properties>
                 <Property name="model_id" value="11"/>
                 <!-- Scale modes: None, BBToModel, ModelToBB -->
-                <Property name="scaleMode" value="ModelToBB"/>
+                <Property name="scaleMode" value="None"/>
             </Properties>
 		</Vehicle>
 		<Vehicle name="audi_q7_2015" vehicleCategory="car" mass="2550" model3d="../models/vehicles/audi_q7_2015/audi_q7_2015.xoma">
 			<BoundingBox>
 				<Center x="1.4384" y="0.000" z="0.874"/>
-				<Dimensions length="5.038" width="2.331" height="1.748"/>
+				<Dimensions length="5.038" width="2.243" height="1.748"/>
 			</BoundingBox>
 			<Performance maxSpeed="62.0" maxDeceleration="8.5" maxAcceleration="4.5"/>
 			<Axles>
@@ -114,13 +114,13 @@
 			</Axles><Properties>
                 <Property name="model_id" value="14"/>
                 <!-- Scale modes: None, BBToModel, ModelToBB -->
-                <Property name="scaleMode" value="ModelToBB"/>
+                <Property name="scaleMode" value="None"/>
             </Properties>
 		</Vehicle>
 		<Vehicle name="mini_countryman_2016" vehicleCategory="car" mass="1500" model3d="../models/vehicles/mini_countryman_2016/mini_countryman_2016.xoma">
 			<BoundingBox>
-				<Center x="1.3492" y="0.000" z="0.794"/>
-				<Dimensions length="4.308" width="1.975" height="1.587"/>
+				<Center x="1.3486" y="0.000" z="0.794"/>
+				<Dimensions length="4.306" width="1.975" height="1.587"/>
 			</BoundingBox>
 			<Performance maxSpeed="55.0" maxDeceleration="8.0" maxAcceleration="4.0"/>
 			<Axles>
@@ -130,8 +130,267 @@
 			<Properties>
                 <Property name="model_id" value="15"/>
                 <!-- Scale modes: None, BBToModel, ModelToBB -->
-                <Property name="scaleMode" value="ModelToBB"/>
+                <Property name="scaleMode" value="None"/>
             </Properties>
+		</Vehicle>
+		<Vehicle name="bmw_x1_2016" vehicleCategory="car" mass="1800" model3d="../models/vehicles/bmw_x1_2016/bmw_x1_2016.xoma">
+			<BoundingBox>
+				<Center x="1.3770" y="0.000" z="0.832"/>
+				<Dimensions length="4.751" width="2.091" height="1.645"/>
+			</BoundingBox>
+			<Performance maxSpeed="56.0" maxDeceleration="8.0" maxAcceleration="4.0"/>
+			<Axles>
+				<FrontAxle maxSteering="0.6" wheelDiameter="0.7585" trackWidth="1.5426" positionX="2.86" positionZ="0.3792"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.7585" trackWidth="1.5426" positionX="0" positionZ="0.3792"/>
+			</Axles>
+			<Properties>
+                <Property name="model_id" value="7"/>
+                <!-- Scale modes: None, BBToModel, ModelToBB -->
+                <Property name="scaleMode" value="None"/>
+            </Properties>
+		</Vehicle>
+		<Vehicle name="mercedes_sl65amg_2008" vehicleCategory="car" mass="2200" model3d="../models/vehicles/mercedes_sl65amg_2008/mercedes_sl65amg_2008.xoma">
+			<BoundingBox>
+				<Center x="1.388" y="0.000" z="0.708"/>
+				<Dimensions length="5.087" width="2.291" height="1.416"/>
+			</BoundingBox>
+			<Performance maxSpeed="69.0" maxDeceleration="9.5" maxAcceleration="7.0"/>
+			<Axles>
+				<FrontAxle maxSteering="0.7" wheelDiameter="0.7507" trackWidth="1.843" positionX="2.8045" positionZ="0.3753"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.7507" trackWidth="1.843" positionX="0" positionZ="0.3753"/>
+			</Axles>
+			<Properties>
+                <Property name="model_id" value="9"/>
+                <!-- Scale modes: None, BBToModel, ModelToBB -->
+                <Property name="scaleMode" value="None"/>
+            </Properties>
+		</Vehicle>
+		<Vehicle name="volvo_ex30_2024" vehicleCategory="car" mass="2000" model3d="../models/vehicles/volvo_ex30_2024/volvo_ex30_2024.xoma">
+			<BoundingBox>
+				<Center x="1.3904" y="0.000" z="0.791"/>
+				<Dimensions length="4.239" width="2.027" height="1.582"/>
+			</BoundingBox>
+			<Performance maxSpeed="61.0" maxDeceleration="8.5" maxAcceleration="6.0"/>
+			<Axles>
+				<FrontAxle maxSteering="0.65" wheelDiameter="0.7211" trackWidth="1.6142" positionX="2.7712" positionZ="0.3606"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.7211" trackWidth="1.6142" positionX="0" positionZ="0.3606"/>
+			</Axles>
+			<Properties>
+                <Property name="model_id" value="12"/>
+                <!-- Scale modes: None, BBToModel, ModelToBB -->
+                <Property name="scaleMode" value="None"/>
+            </Properties>
+		</Vehicle>
+		<Vehicle name="tesla_cybertruck_2024" vehicleCategory="truck" mass="3200" model3d="../models/vehicles/tesla_cybertruck_2024/tesla_cybertruck_2024.xoma">
+			<BoundingBox>
+				<Center x="1.7265" y="0.000" z="0.904"/>
+				<Dimensions length="5.684" width="2.073" height="1.808"/>
+			</BoundingBox>
+			<Performance maxSpeed="60.0" maxDeceleration="8.5" maxAcceleration="6.5"/>
+			<Axles>
+				<FrontAxle maxSteering="0.55" wheelDiameter="0.8509" trackWidth="1.7793" positionX="3.6749" positionZ="0.4254"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.8509" trackWidth="1.7793" positionX="0" positionZ="0.4254"/>
+			</Axles>
+			<Properties>
+                <Property name="model_id" value="13"/>
+                <!-- Scale modes: None, BBToModel, ModelToBB -->
+                <Property name="scaleMode" value="None"/>
+            </Properties>
+		</Vehicle>
+		<Vehicle name="honda_prelude_1983" vehicleCategory="car" mass="1050" model3d="../models/vehicles/honda_prelude_1983/honda_prelude_1983.xoma">
+			<BoundingBox>
+				<Center x="1.2057" y="0.000" z="0.633"/>
+				<Dimensions length="4.325" width="1.877" height="1.266"/>
+			</BoundingBox>
+			<Performance maxSpeed="51.4" maxDeceleration="7.8" maxAcceleration="2.7"/>
+			<Axles>
+				<FrontAxle maxSteering="0.6" wheelDiameter="0.6139" trackWidth="1.5037" positionX="2.4496" positionZ="0.3069"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.6139" trackWidth="1.5037" positionX="0" positionZ="0.3069"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="16"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="hyundai_ioniq_5_2022" vehicleCategory="car" mass="1910" model3d="../models/vehicles/hyundai_ioniq_5_2022/hyundai_ioniq_5_2022.xoma">
+			<BoundingBox>
+				<Center x="1.5638" y="0.000" z="0.814"/>
+				<Dimensions length="4.657" width="2.171" height="1.628"/>
+			</BoundingBox>
+			<Performance maxSpeed="51.4" maxDeceleration="10.5" maxAcceleration="3.8"/>
+			<Axles>
+				<FrontAxle maxSteering="0.52" wheelDiameter="0.7512" trackWidth="1.5446" positionX="3.0224" positionZ="0.3756"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.7512" trackWidth="1.5446" positionX="0" positionZ="0.3756"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="17"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="iveco_daily_1982" vehicleCategory="van" mass="2100" model3d="../models/vehicles/iveco_daily_1982/iveco_daily_1982.xoma">
+			<BoundingBox>
+				<Center x="1.1644" y="0.000" z="1.258"/>
+				<Dimensions length="5.871" width="2.321" height="2.516"/>
+			</BoundingBox>
+			<Performance maxSpeed="31.9" maxDeceleration="6.0" maxAcceleration="1.5"/>
+			<Axles>
+				<FrontAxle maxSteering="0.6" wheelDiameter="0.6728" trackWidth="1.7975" positionX="3.31" positionZ="0.3364"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.6728" trackWidth="1.7975" positionX="0" positionZ="0.3364"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="18"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="iveco_daily_2019" vehicleCategory="van" mass="2200" model3d="../models/vehicles/iveco_daily_2019/iveco_daily_2019.xoma">
+			<BoundingBox>
+				<Center x="1.7641" y="0.000" z="1.045"/>
+				<Dimensions length="5.568" width="2.472" height="2.090"/>
+			</BoundingBox>
+			<Performance maxSpeed="43.1" maxDeceleration="7.0" maxAcceleration="2.5"/>
+			<Axles>
+				<FrontAxle maxSteering="0.6" wheelDiameter="0.7209" trackWidth="1.7513" positionX="3.52" positionZ="0.3604"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.7209" trackWidth="1.7513" positionX="0" positionZ="0.3604"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="19"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="mazda_titan_1992" vehicleCategory="truck" mass="2300" model3d="../models/vehicles/mazda_titan_1992/mazda_titan_1992.xoma">
+			<BoundingBox>
+				<Center x="1.2173" y="0.000" z="1.005"/>
+				<Dimensions length="5.002" width="1.879" height="2.010"/>
+			</BoundingBox>
+			<Performance maxSpeed="30.6" maxDeceleration="6.0" maxAcceleration="1.5"/>
+			<Axles>
+				<FrontAxle maxSteering="0.6" wheelDiameter="0.7067" trackWidth="1.3822" positionX="2.5975" positionZ="0.3533"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.7067" trackWidth="1.2035" positionX="0" positionZ="0.3533"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="20"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="mercedes_g_class_2008" vehicleCategory="car" mass="2455" model3d="../models/vehicles/mercedes_g_class_2008/mercedes_g_class_2008.xoma">
+			<BoundingBox>
+				<Center x="1.2889" y="0.000" z="0.975"/>
+				<Dimensions length="4.704" width="1.989" height="1.949"/>
+			</BoundingBox>
+			<Performance maxSpeed="58.3" maxDeceleration="9.0" maxAcceleration="4.6"/>
+			<Axles>
+				<FrontAxle maxSteering="0.45" wheelDiameter="0.7752" trackWidth="1.4783" positionX="2.8496" positionZ="0.3876"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.7752" trackWidth="1.4783" positionX="0" positionZ="0.3876"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="21"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="mercedes_sprinter_2006" vehicleCategory="van" mass="2100" model3d="../models/vehicles/mercedes_sprinter_2006/mercedes_sprinter_2006.xoma">
+			<BoundingBox>
+				<Center x="1.6232" y="0.000" z="1.296"/>
+				<Dimensions length="6.079" width="2.386" height="2.593"/>
+			</BoundingBox>
+			<Performance maxSpeed="43.1" maxDeceleration="7.0" maxAcceleration="2.5"/>
+			<Axles>
+				<FrontAxle maxSteering="0.56" wheelDiameter="0.7433" trackWidth="1.6843" positionX="3.6651" positionZ="0.3716"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.7433" trackWidth="1.6843" positionX="0" positionZ="0.3716"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="22"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="mitsubishi_delica_1986" vehicleCategory="van" mass="1440" model3d="../models/vehicles/mitsubishi_delica_1986/mitsubishi_delica_1986.xoma">
+			<BoundingBox>
+				<Center x="1.2440" y="0.000" z="0.918"/>
+				<Dimensions length="4.323" width="1.866" height="1.836"/>
+			</BoundingBox>
+			<Performance maxSpeed="37.5" maxDeceleration="6.0" maxAcceleration="2.0"/>
+			<Axles>
+				<FrontAxle maxSteering="0.6" wheelDiameter="0.691" trackWidth="1.3378" positionX="2.235" positionZ="0.3455"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.691" trackWidth="1.3378" positionX="0" positionZ="0.3455"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="23"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="nissan_350z_2003" vehicleCategory="car" mass="1450" model3d="../models/vehicles/nissan_350z_2003/nissan_350z_2003.xoma">
+			<BoundingBox>
+				<Center x="1.3154" y="0.000" z="0.687"/>
+				<Dimensions length="4.350" width="1.978" height="1.375"/>
+			</BoundingBox>
+			<Performance maxSpeed="69.4" maxDeceleration="9.9" maxAcceleration="4.7"/>
+			<Axles>
+				<FrontAxle maxSteering="0.65" wheelDiameter="0.7447" trackWidth="1.5691" positionX="2.6641" positionZ="0.3723"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.7447" trackWidth="1.5691" positionX="0" positionZ="0.3723"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="24"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="nissan_skyline_gtr_1989" vehicleCategory="car" mass="1430" model3d="../models/vehicles/nissan_skyline_gtr_1989/nissan_skyline_gtr_1989.xoma">
+			<BoundingBox>
+				<Center x="1.2975" y="0.000" z="0.665"/>
+				<Dimensions length="4.525" width="1.868" height="1.329"/>
+			</BoundingBox>
+			<Performance maxSpeed="69.4" maxDeceleration="9.8" maxAcceleration="5.0"/>
+			<Axles>
+				<FrontAxle maxSteering="0.65" wheelDiameter="0.6603" trackWidth="1.5156" positionX="2.615" positionZ="0.3301"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.6603" trackWidth="1.5156" positionX="0" positionZ="0.3301"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="25"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="shacman_x6000_2019" vehicleCategory="truck" mass="7600" model3d="../models/vehicles/shacman_x6000_2019/shacman_x6000_2019.xoma">
+			<BoundingBox>
+				<Center x="1.8422" y="0.000" z="1.774"/>
+				<Dimensions length="5.769" width="2.822" height="3.548"/>
+			</BoundingBox>
+			<Performance maxSpeed="25.0" maxDeceleration="6.0" maxAcceleration="1.2"/>
+			<Axles>
+				<FrontAxle maxSteering="0.6" wheelDiameter="1.0822" trackWidth="1.8883" positionX="3.5543" positionZ="0.5411"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="1.0741" trackWidth="1.6839" positionX="0" positionZ="0.537"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="26"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="tesla_model3_2017" vehicleCategory="car" mass="1922" model3d="../models/vehicles/tesla_model3_2017/tesla_model3_2017.xoma">
+			<BoundingBox>
+				<Center x="1.4066" y="0.000" z="0.727"/>
+				<Dimensions length="4.694" width="2.096" height="1.455"/>
+			</BoundingBox>
+			<Performance maxSpeed="64.7" maxDeceleration="11.2" maxAcceleration="6.3"/>
+			<Axles>
+				<FrontAxle maxSteering="0.52" wheelDiameter="0.7318" trackWidth="1.608" positionX="2.9541" positionZ="0.3659"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.7318" trackWidth="1.608" positionX="0" positionZ="0.3659"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="27"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
+		</Vehicle>
+		<Vehicle name="toyota_corolla_2014" vehicleCategory="car" mass="1300" model3d="../models/vehicles/toyota_corolla_2014/toyota_corolla_2014.xoma">
+			<BoundingBox>
+				<Center x="1.3743" y="0.000" z="0.732"/>
+				<Dimensions length="4.611" width="2.160" height="1.465"/>
+			</BoundingBox>
+			<Performance maxSpeed="54.2" maxDeceleration="10.2" maxAcceleration="2.8"/>
+			<Axles>
+				<FrontAxle maxSteering="0.6" wheelDiameter="0.6561" trackWidth="1.5143" positionX="2.7" positionZ="0.3281"/>
+				<RearAxle maxSteering="0.0" wheelDiameter="0.6561" trackWidth="1.5143" positionX="0" positionZ="0.3281"/>
+			</Axles>
+			<Properties>
+				<Property name="model_id" value="28"/>
+				<Property name="scaleMode" value="None"/>
+			</Properties>
 		</Vehicle>
     </Catalog>
 </OpenSCENARIO>

@@ -1,0 +1,349 @@
+{
+  "metadata": {
+    "name": "Mercedes SL65 AMG",
+    "description": "A 3D model of a Mercedes SL65 AMG",
+    "uuid": "fcea09f3-26cb-4c0d-8361-8c9317741b5e",
+    "authors": [
+      "Clemens Linnhoff <clemens.linnhoff@persival.de>",
+      "Dogan Ulus <dogan.ulus@bogazici.edu.tr>"
+    ],
+    "license": "MPL-2.0 AND CC-BY-4.0",
+    "copyrights": [
+      "(C) 2025 Persival GmbH",
+      "(c) 2025 Dogan Ulus <dogan.ulus@bogazici.edu.tr>",
+      "(c) 2023 Ajay Gawde <https://sketchfab.com/aagawde>, licensed under CC-BY-4.0"
+    ],
+    "openMaterial3dVersion": "1.1.0",
+    "assetVersion": "2.1.0",
+    "assetType": "object",
+    "objectClass": "vehicle",
+    "boundingBox": {
+      "x": [
+        -2.5435,
+        2.5435
+      ],
+      "y": [
+        -1.1454,
+        1.1454
+      ],
+      "z": [
+        0.0,
+        1.416
+      ]
+    },
+    "vehicleClassData": {
+      "vehicleCategory": "car",
+      "axles": {
+        "frontAxle": {
+          "maxSteering": 0.7,
+          "wheelDiameter": 0.7507,
+          "trackWidth": 1.843,
+          "positionX": 1.4165,
+          "positionZ": 0.3753
+        },
+        "rearAxle": {
+          "maxSteering": 0.0,
+          "wheelDiameter": 0.7507,
+          "trackWidth": 1.843,
+          "positionX": -1.388,
+          "positionZ": 0.3753
+        }
+      },
+      "performance": {
+        "maxSpeed": 69.0,
+        "maxAcceleration": 7.0,
+        "maxDeceleration": 9.5
+      },
+      "mass": 2200
+    },
+    "meshCount": 22,
+    "triangleCount": 22242,
+    "animated": false,
+    "textureResolutions": [
+      ""
+    ],
+    "pbrMaterialWorkflow": "metallic",
+    "normalMapFormat": "OpenGL"
+  },
+  "materialMappingUri": "../../persival_mapping_table.xomm",
+  "lightDefinitions": [
+    {
+      "node": "Grp_Light_Low_Beam_Left_0",
+      "luminousIntensity": 23100,
+      "innerConeAngle": 0.174533,
+      "outerConeAngle": 0.785398,
+      "temperature": 4100
+    },
+    {
+      "node": "Grp_Light_High_Beam_Left_0",
+      "luminousIntensity": 92700,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.349066,
+      "temperature": 4100
+    },
+    {
+      "node": "Grp_Light_Indicator_Left_0",
+      "luminousIntensity": 418,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Indicator_Left_1",
+      "luminousIntensity": 158,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Reverse_Left_0",
+      "luminousIntensity": 155,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Brake_Left_0",
+      "luminousIntensity": 125,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Tail_Left_0",
+      "luminousIntensity": 8.2,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Low_Beam_Right_0",
+      "luminousIntensity": 23100,
+      "innerConeAngle": 0.174533,
+      "outerConeAngle": 0.785398,
+      "temperature": 4100
+    },
+    {
+      "node": "Grp_Light_High_Beam_Right_0",
+      "luminousIntensity": 92700,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.349066,
+      "temperature": 4100
+    },
+    {
+      "node": "Grp_Light_Indicator_Right_0",
+      "luminousIntensity": 418,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Indicator_Right_1",
+      "luminousIntensity": 158,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Reverse_Right_0",
+      "luminousIntensity": 155,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Brake_Right_0",
+      "luminousIntensity": 125,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Tail_Right_0",
+      "luminousIntensity": 8.2,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    }
+  ],
+  "emissiveLightMapping": [
+    {
+      "assocNode": "Grp_Light_Low_Beam_Left_0",
+      "materialName": "Polymer_PP_-_Cover_Chrome_LightLowBeamLeft0",
+      "luminance": 439000.0,
+      "color": {
+        "r": 255,
+        "g": 214,
+        "b": 170
+      }
+    },
+    {
+      "assocNode": "Grp_Light_High_Beam_Left_0",
+      "materialName": "Polymer_PP_-_Cover_Chrome_LightLowBeamLeft0",
+      "luminance": 1760000.0,
+      "color": {
+        "r": 255,
+        "g": 214,
+        "b": 170
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Left_0",
+      "materialName": "Polymer_PP_OrangeLightIndicatorLeft0",
+      "luminance": 30800.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Left_1",
+      "materialName": "Polymer_PP_OrangeLightIndicatorLeft1",
+      "luminance": 15500.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Brake_Left_0",
+      "materialName": "Polymer_PP_RedLightBrakeLeft0",
+      "luminance": 3860.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Tail_Left_0",
+      "materialName": "Polymer_PP_RedLightBrakeLeft0",
+      "luminance": 253.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Low_Beam_Right_0",
+      "materialName": "Polymer_PP_-_Cover_Chrome_LightLowBeamRight0",
+      "luminance": 439000.0,
+      "color": {
+        "r": 255,
+        "g": 214,
+        "b": 170
+      }
+    },
+    {
+      "assocNode": "Grp_Light_High_Beam_Right_0",
+      "materialName": "Polymer_PP_-_Cover_Chrome_LightLowBeamRight0",
+      "luminance": 1760000.0,
+      "color": {
+        "r": 255,
+        "g": 214,
+        "b": 170
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Right_0",
+      "materialName": "Polymer_PP_OrangeLightIndicatorRight0",
+      "luminance": 30800.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Right_1",
+      "materialName": "Polymer_PP_OrangeLightIndicatorRight1",
+      "luminance": 15500.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Brake_Right_0",
+      "materialName": "Polymer_PP_RedLightBrakeRight0",
+      "luminance": 3860.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Tail_Right_0",
+      "materialName": "Polymer_PP_RedLightBrakeRight0",
+      "luminance": 253.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    }
+  ],
+  "geometryProperties": [
+    {
+      "node": "Body_Glass",
+      "thickness": 0.004
+    },
+    {
+      "node": "Light_Front_Left",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Front_Right",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Rear_Left",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Rear_Right",
+      "thickness": 0.003
+    },
+    {
+      "node": "Body_Glazing",
+      "thickness": 0.004
+    }
+  ]
+}

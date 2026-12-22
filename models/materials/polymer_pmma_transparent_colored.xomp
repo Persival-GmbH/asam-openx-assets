@@ -1,0 +1,23 @@
+{
+    "metadata": {
+        "name": "polymer_pmma_transparent_colored",
+        "description": "Colored PMMA tail light and indicator lens.",
+        "uuid": "564c2d3e-359e-4853-8f0d-31fc8f8bdaba",
+        "materialVersion": "1.0.0",
+        "creationDate": "20261124T120000Z",
+        "openMaterial3dVersion": "1.0.0",
+        "copyrights": [
+            "(C) 2026, Persival GmbH"
+        ],
+        "license": "MPL-2.0",
+        "authors": [
+            "Persival GmbH"
+        ]
+    },
+    "materialProperties": {
+        "electromagneticPropertiesUri": "./look-up_tables/polymer_pmma_emp.xompt",
+        "brdfUris": [
+            "./look-up_tables/polymer_lambertian_50_pc_lidar_brdf.xompt"
+        ]
+    }
+}

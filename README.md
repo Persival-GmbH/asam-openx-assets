@@ -46,11 +46,17 @@ The following ASAM OpenMATERIAL 3D assets are included in this repository includ
 
 #### Vehicles
 
-|                                                                                  |                                                                                        |                                                                                |
-|----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
-| ![vehicle_audi_q7_2015.png](doc/images/vehicle_audi_q7_2015.png)                 | ![vehicle_audi_tt_2014_roadster.png](doc/images/vehicle_audi_tt_2014_roadster.png)     | ![vehicle_dacia_duster_2010.png](doc/images/vehicle_dacia_duster_2010.png)     |
-| ![vehicle_fiat_ducato_2014.png](doc/images/vehicle_fiat_ducato_2014.png)         | ![vehicle_gmc_hummer_2021_pickup.png](doc/images/vehicle_gmc_hummer_2021_pickup.png)   | ![vehicle_hyundai_tucson_2015.png](doc/images/vehicle_hyundai_tucson_2015.png) |
-| ![vehicle_mini_countryman_2016.png](doc/images/vehicle_mini_countryman_2016.png) | ![vehicle_volvo_v60_polestar_2013.png](doc/images/vehicle_volvo_v60_polestar_2013.png) |                                                                                |
+|                                                                                        |                                                                                        |                                                                                        |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| ![vehicle_audi_q7_2015.png](doc/images/vehicle_audi_q7_2015.png)                       | ![vehicle_audi_tt_2014_roadster.png](doc/images/vehicle_audi_tt_2014_roadster.png)     | ![vehicle_bmw_x1_2016.png](doc/images/vehicle_bmw_x1_2016.png)                         |
+| ![vehicle_dacia_duster_2010.png](doc/images/vehicle_dacia_duster_2010.png)             | ![vehicle_fiat_ducato_2014.png](doc/images/vehicle_fiat_ducato_2014.png)               | ![vehicle_gmc_hummer_2021_pickup.png](doc/images/vehicle_gmc_hummer_2021_pickup.png)   |
+| ![vehicle_honda_prelude_1983.png](doc/images/vehicle_honda_prelude_1983.png)           | ![vehicle_hyundai_ioniq_5_2022.png](doc/images/vehicle_hyundai_ioniq_5_2022.png)       | ![vehicle_hyundai_tucson_2015.png](doc/images/vehicle_hyundai_tucson_2015.png)         |
+| ![vehicle_iveco_daily_1982.png](doc/images/vehicle_iveco_daily_1982.png)               | ![vehicle_iveco_daily_2019.png](doc/images/vehicle_iveco_daily_2019.png)               | ![vehicle_mazda_titan_1992.png](doc/images/vehicle_mazda_titan_1992.png)               |
+| ![vehicle_mercedes_g_class_2008.png](doc/images/vehicle_mercedes_g_class_2008.png)     | ![vehicle_mercedes_sl65amg_2008.png](doc/images/vehicle_mercedes_sl65amg_2008.png)     | ![vehicle_mercedes_sprinter_2006.png](doc/images/vehicle_mercedes_sprinter_2006.png)   |
+| ![vehicle_mini_countryman_2016.png](doc/images/vehicle_mini_countryman_2016.png)       | ![vehicle_mitsubishi_delica_1986.png](doc/images/vehicle_mitsubishi_delica_1986.png)   | ![vehicle_nissan_350z_2003.png](doc/images/vehicle_nissan_350z_2003.png)               |
+| ![vehicle_nissan_skyline_gtr_1989.png](doc/images/vehicle_nissan_skyline_gtr_1989.png) | ![vehicle_shacman_x6000_2019.png](doc/images/vehicle_shacman_x6000_2019.png)           | ![vehicle_tesla_cybertruck_2024.png](doc/images/vehicle_tesla_cybertruck_2024.png)     |
+| ![vehicle_tesla_model3_2017.png](doc/images/vehicle_tesla_model3_2017.png)             | ![vehicle_toyota_corolla_2014.png](doc/images/vehicle_toyota_corolla_2014.png)         | ![vehicle_volvo_ex30_2024.png](doc/images/vehicle_volvo_ex30_2024.png)                 |
+| ![vehicle_volvo_v60_polestar_2013.png](doc/images/vehicle_volvo_v60_polestar_2013.png) |                                                                                        |                                                                                        |
 
 #### Environments
 

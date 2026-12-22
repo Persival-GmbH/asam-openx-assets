@@ -1,0 +1,18 @@
+{
+    "metadata": {
+        "name": "20_percent_calibration_target_lidar_material",
+        "description": "Material properties of 20 percent calibration-target for lidar sensor.",
+        "uuid": "d71a6a73-935d-4caa-8f09-8c1b06cfc372",
+        "materialVersion": "1.0.0",
+        "creationDate": "20261222T120000Z",
+        "openMaterial3dVersion": "1.0.0",
+        "copyrights": ["(C) 2026, Persival GmbH"],
+        "license": "MPL-2.0",
+        "authors": ["Persival GmbH"]
+    },
+    "materialProperties": {
+        "brdfUris": [
+            "./look-up_tables/polymer_lambertian_20_pc_lidar_brdf.xompt"
+        ]
+    }
+}
