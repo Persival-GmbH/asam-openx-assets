@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "name": "polymer_pmma_emp",
+    "description": "Electromagnetic properties of PMMA (acrylic, retro reflectors) at 77 GHz",
+    "uuid": "25864f4a-d353-4c43-b4d0-74dc4bcec8ec",
+    "materialVersion": "1.0.0",
+    "creationDate": "20261120T120000Z",
+    "openMaterial3dVersion": "1.0.0",
+    "copyrights": ["(C) 2026, Persival GmbH"],
+    "license": "MPL-2.0",
+    "authors": ["lukas.elster@persival.de"],
+    "sources": "ITU-R P.2040-4 (09/2025), Table 3, eqs. (57)-(59): eps_r' = a*f^b, sigma = c*f^d [S/m], eps_r'' = 17.98*sigma/f, f in GHz; clear acrylic row a=2.58, b=0, c=0.0001, d=1.6524 (110-330 GHz, extrapolated); f = c/lambda = 77.008 GHz for lambda = 0.003893 m."
+  },
+  "electromagneticProperties": [
+    [0.003893, 300.0, 50.0, 1.0, 0.0, 2.58, 0.03059]
+  ]
+}

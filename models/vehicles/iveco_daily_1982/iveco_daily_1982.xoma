@@ -1,0 +1,535 @@
+{
+  "$schema": "https://raw.githubusercontent.com/asam-ev/OpenMATERIAL-3D/refs/tags/v1.1.0/schemas/asset_schema.json",
+  "metadata": {
+    "name": "Iveco Daily",
+    "description": "A 3D model of an Iveco Daily (first generation, 1982) 35.8 high-roof panel van with a right-hand sliding door and twin rear doors, suitable for use in simulations and visualizations.",
+    "uuid": "f5954073-286f-40df-829d-32264d4196d8",
+    "authors": [
+      "Clemens Linnhoff <clemens.linnhoff@persival.de>",
+      "Dogan Ulus <dogan.ulus@bogazici.edu.tr>"
+    ],
+    "license": "MPL-2.0 AND CC-BY-4.0",
+    "copyrights": [
+      "(C) 2026 Persival GmbH",
+      "(c) 2026 Dogan Ulus <dogan.ulus@bogazici.edu.tr>",
+      "(c) 2023 kekomag <https://sketchfab.com/kekomag>, licensed under CC-BY-4.0"
+    ],
+    "openMaterial3dVersion": "1.1.0",
+    "assetVersion": "2026.12.17",
+    "assetType": "object",
+    "objectClass": "vehicle",
+    "boundingBox": {
+      "x": [
+        -2.93422,
+        2.9364
+      ],
+      "y": [
+        -1.16041,
+        1.16041
+      ],
+      "z": [
+        0.0,
+        2.51638
+      ]
+    },
+    "vehicleClassData": {
+      "vehicleCategory": "van",
+      "axles": {
+        "frontAxle": {
+          "maxSteering": 0.6,
+          "wheelDiameter": 0.6728,
+          "trackWidth": 1.7975,
+          "positionX": 2.1467,
+          "positionZ": 0.3364
+        },
+        "rearAxle": {
+          "maxSteering": 0.0,
+          "wheelDiameter": 0.6728,
+          "trackWidth": 1.7975,
+          "positionX": -1.1633,
+          "positionZ": 0.3364
+        }
+      },
+      "performance": {
+        "maxSpeed": 31.9,
+        "maxAcceleration": 1.5,
+        "maxDeceleration": 6.0
+      },
+      "mass": 2100
+    },
+    "meshCount": 39,
+    "triangleCount": 40704,
+    "animated": false,
+    "textureResolutions": [
+      ""
+    ],
+    "pbrMaterialWorkflow": "metallic",
+    "normalMapFormat": "OpenGL"
+  },
+  "materialMappingUri": "../../persival_mapping_table.xomm",
+  "lightDefinitions": [
+    {
+      "node": "Grp_Light_Brake_Left_0",
+      "luminousIntensity": 125,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Brake_Right_0",
+      "luminousIntensity": 125,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_High_Beam_Left_0",
+      "luminousIntensity": 92700,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.349066,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_High_Beam_Right_0",
+      "luminousIntensity": 92700,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.349066,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Indicator_Left_0",
+      "luminousIntensity": 418,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Indicator_Left_1",
+      "luminousIntensity": 118,
+      "innerConeAngle": 0.174533,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Indicator_Left_2",
+      "luminousIntensity": 158,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Indicator_Right_0",
+      "luminousIntensity": 418,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Indicator_Right_1",
+      "luminousIntensity": 118,
+      "innerConeAngle": 0.174533,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Indicator_Right_2",
+      "luminousIntensity": 158,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_License_Plate_0",
+      "luminousIntensity": 0.6,
+      "innerConeAngle": 0.523599,
+      "outerConeAngle": 1.308997,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Low_Beam_Left_0",
+      "luminousIntensity": 23100,
+      "innerConeAngle": 0.174533,
+      "outerConeAngle": 0.785398,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Low_Beam_Right_0",
+      "luminousIntensity": 23100,
+      "innerConeAngle": 0.174533,
+      "outerConeAngle": 0.785398,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Position_Left_0",
+      "luminousIntensity": 23.7,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Position_Right_0",
+      "luminousIntensity": 23.7,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Reverse_Left_0",
+      "luminousIntensity": 155,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Reverse_Right_0",
+      "luminousIntensity": 155,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Tail_Left_0",
+      "luminousIntensity": 8.2,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Tail_Right_0",
+      "luminousIntensity": 8.2,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    }
+  ],
+  "emissiveLightMapping": [
+    {
+      "assocNode": "Grp_Light_Brake_Left_0",
+      "materialName": "Polymer_PP_RedLightBrakeLeft0",
+      "luminance": 8200.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Brake_Right_0",
+      "materialName": "Polymer_PP_RedLightBrakeRight0",
+      "luminance": 8200.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_High_Beam_Left_0",
+      "materialName": "Polymer_PP_WhiteLightHighBeamLeft0",
+      "luminance": 3090000.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_High_Beam_Right_0",
+      "materialName": "Polymer_PP_WhiteLightHighBeamRight0",
+      "luminance": 3090000.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Left_0",
+      "materialName": "Polymer_PP_OrangeLightIndicatorLeft0",
+      "luminance": 45200.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Left_1",
+      "materialName": "Polymer_PP_OrangeLightIndicatorLeft1",
+      "luminance": 30600.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Left_2",
+      "materialName": "Polymer_PP_OrangeLightIndicatorLeft2",
+      "luminance": 13600.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Right_0",
+      "materialName": "Polymer_PP_OrangeLightIndicatorRight0",
+      "luminance": 45200.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Right_1",
+      "materialName": "Polymer_PP_OrangeLightIndicatorRight1",
+      "luminance": 30700.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Right_2",
+      "materialName": "Polymer_PP_OrangeLightIndicatorRight2",
+      "luminance": 13600.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_License_Plate_0",
+      "materialName": "Polymer_PP_WhiteLightLicensePlate0",
+      "luminance": 208.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Low_Beam_Left_0",
+      "materialName": "Polymer_PP_WhiteLightLowBeamLeft0",
+      "luminance": 770000.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Low_Beam_Right_0",
+      "materialName": "Polymer_PP_WhiteLightLowBeamRight0",
+      "luminance": 770000.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Position_Left_0",
+      "materialName": "Polymer_PP_WhiteLightPositionLeft0",
+      "luminance": 2560.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Position_Right_0",
+      "materialName": "Polymer_PP_WhiteLightPositionRight0",
+      "luminance": 2560.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Reverse_Left_0",
+      "materialName": "Polymer_PP_WhiteLightReverseLeft0",
+      "luminance": 17800.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Reverse_Right_0",
+      "materialName": "Polymer_PP_WhiteLightReverseRight0",
+      "luminance": 17800.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Tail_Left_0",
+      "materialName": "Polymer_PP_RedLightTailLeft0",
+      "luminance": 538.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Tail_Right_0",
+      "materialName": "Polymer_PP_RedLightTailRight0",
+      "luminance": 538.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    }
+  ],
+  "geometryProperties": [
+    {
+      "node": "Door_Left_0_Glass",
+      "thickness": 0.004
+    },
+    {
+      "node": "Door_Rear_0_Glass",
+      "thickness": 0.004
+    },
+    {
+      "node": "Door_Rear_1_Glass",
+      "thickness": 0.004
+    },
+    {
+      "node": "Door_Right_0_Glass",
+      "thickness": 0.004
+    },
+    {
+      "node": "Light_Brake_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Brake_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_High_Beam_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_High_Beam_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Indicator_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Indicator_Left_1",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Indicator_Left_2",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Indicator_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Indicator_Right_1",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Indicator_Right_2",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_License_Plate_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Low_Beam_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Low_Beam_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Position_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Position_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Reverse_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Reverse_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Tail_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Tail_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Body_Glass",
+      "thickness": 0.004
+    }
+  ]
+}

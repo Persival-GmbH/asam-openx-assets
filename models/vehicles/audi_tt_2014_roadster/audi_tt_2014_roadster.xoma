@@ -13,8 +13,8 @@
       "(c) 2025 Dogan Ulus <dogan.ulus@bogazici.edu.tr>",
       "(c) 2019 razor24 <https://sketchfab.com/razor24>, licensed under CC-BY-4.0"
     ],
-    "openMaterial3dVersion": "1.0.0",
-    "assetVersion": "2025.8.21",
+    "openMaterial3dVersion": "1.1.0",
+    "assetVersion": "2026.12.17",
     "assetType": "object",
     "objectClass": "vehicle",
     "boundingBox": {
@@ -56,8 +56,8 @@
       },
       "mass": 1550
     },
-    "meshCount": 32,
-    "triangleCount": 32261,
+    "meshCount": 35,
+    "triangleCount": 38731,
     "animated": false,
     "textureResolutions": [
       ""
@@ -65,5 +65,424 @@
     "pbrMaterialWorkflow": "metallic",
     "normalMapFormat": "OpenGL"
   },
-  "materialMappingUri": "../../persival_mapping_table.xomm"
+  "materialMappingUri": "../../persival_mapping_table.xomm",
+  "lightDefinitions": [
+    {
+      "node": "Grp_Light_Brake_Center_0",
+      "luminousIntensity": 52,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.174533,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Brake_Left_0",
+      "luminousIntensity": 125,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Brake_Right_0",
+      "luminousIntensity": 125,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Day_Left_0",
+      "luminousIntensity": 693,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.349066,
+      "temperature": 6000
+    },
+    {
+      "node": "Grp_Light_Day_Right_0",
+      "luminousIntensity": 693,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.349066,
+      "temperature": 6000
+    },
+    {
+      "node": "Grp_Light_High_Beam_Left_0",
+      "luminousIntensity": 92700,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.349066,
+      "temperature": 4100
+    },
+    {
+      "node": "Grp_Light_High_Beam_Right_0",
+      "luminousIntensity": 92700,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.349066,
+      "temperature": 4100
+    },
+    {
+      "node": "Grp_Light_Indicator_Left_0",
+      "luminousIntensity": 418,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Indicator_Left_1",
+      "luminousIntensity": 158,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Indicator_Right_0",
+      "luminousIntensity": 418,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Indicator_Right_1",
+      "luminousIntensity": 158,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Low_Beam_Left_0",
+      "luminousIntensity": 23100,
+      "innerConeAngle": 0.174533,
+      "outerConeAngle": 0.785398,
+      "temperature": 4100
+    },
+    {
+      "node": "Grp_Light_Low_Beam_Right_0",
+      "luminousIntensity": 23100,
+      "innerConeAngle": 0.174533,
+      "outerConeAngle": 0.785398,
+      "temperature": 4100
+    },
+    {
+      "node": "Grp_Light_Reverse_Left_0",
+      "luminousIntensity": 155,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Reverse_Right_0",
+      "luminousIntensity": 155,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "temperature": 3200
+    },
+    {
+      "node": "Grp_Light_Tail_Left_0",
+      "luminousIntensity": 8.2,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "node": "Grp_Light_Tail_Right_0",
+      "luminousIntensity": 8.2,
+      "innerConeAngle": 0.087266,
+      "outerConeAngle": 0.785398,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    }
+  ],
+  "emissiveLightMapping": [
+    {
+      "assocNode": "Grp_Light_Brake_Center_0",
+      "materialName": "Polymer_PP_RedLightBrakeCenter0",
+      "luminance": 3780.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Brake_Left_0",
+      "materialName": "Polymer_PP_RedLightBrakeLeft0",
+      "luminance": 10100.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Brake_Right_0",
+      "materialName": "Polymer_PP_RedLightBrakeRight0",
+      "luminance": 10100.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Day_Left_0",
+      "materialName": "Polymer_PP_WhiteLightDayLeft0",
+      "luminance": 240000.0,
+      "color": {
+        "r": 255,
+        "g": 244,
+        "b": 240
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Day_Right_0",
+      "materialName": "Polymer_PP_WhiteLightDayRight0",
+      "luminance": 239000.0,
+      "color": {
+        "r": 255,
+        "g": 244,
+        "b": 240
+      }
+    },
+    {
+      "assocNode": "Grp_Light_High_Beam_Left_0",
+      "materialName": "Polymer_PP_WhiteLightHighBeamLeft0",
+      "luminance": 38300000.0,
+      "color": {
+        "r": 255,
+        "g": 214,
+        "b": 170
+      }
+    },
+    {
+      "assocNode": "Grp_Light_High_Beam_Right_0",
+      "materialName": "Polymer_PP_WhiteLightHighBeamRight0",
+      "luminance": 38300000.0,
+      "color": {
+        "r": 255,
+        "g": 214,
+        "b": 170
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Left_0",
+      "materialName": "Polymer_PP_OrangeLightIndicatorLeft0",
+      "luminance": 265000.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Left_1",
+      "materialName": "Polymer_PP_OrangeLightIndicatorLeft1",
+      "luminance": 73200.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Right_0",
+      "materialName": "Polymer_PP_OrangeLightIndicatorRight0",
+      "luminance": 265000.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Indicator_Right_1",
+      "materialName": "Polymer_PP_OrangeLightIndicatorRight1",
+      "luminance": 73200.0,
+      "color": {
+        "r": 255,
+        "g": 124,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Low_Beam_Left_0",
+      "materialName": "Polymer_PP_WhiteLightLowBeamLeft0",
+      "luminance": 11100000.0,
+      "color": {
+        "r": 255,
+        "g": 214,
+        "b": 170
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Low_Beam_Right_0",
+      "materialName": "Polymer_PP_WhiteLightLowBeamRight0",
+      "luminance": 11100000.0,
+      "color": {
+        "r": 255,
+        "g": 214,
+        "b": 170
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Reverse_Left_0",
+      "materialName": "Polymer_PP_WhiteLightReverseLeft0",
+      "luminance": 249000.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Reverse_Right_0",
+      "materialName": "Polymer_PP_WhiteLightReverseRight0",
+      "luminance": 249000.0,
+      "color": {
+        "r": 255,
+        "g": 191,
+        "b": 122
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Tail_Left_0",
+      "materialName": "Polymer_PP_RedLightTailLeft0",
+      "luminance": 2630.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "assocNode": "Grp_Light_Tail_Right_0",
+      "materialName": "Polymer_PP_RedLightTailRight0",
+      "luminance": 2630.0,
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    }
+  ],
+  "geometryProperties": [
+    {
+      "node": "Light_Brake_Center_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Brake_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Brake_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Day_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Day_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_High_Beam_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_High_Beam_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Indicator_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Indicator_Left_1",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Indicator_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Indicator_Right_1",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Low_Beam_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Low_Beam_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Reverse_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Reverse_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Tail_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Light_Tail_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Backlights_Static_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Backlights_Static_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Frontlights_Static_Left_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Frontlights_Static_Right_0",
+      "thickness": 0.003
+    },
+    {
+      "node": "Exterior_Static_Glazing",
+      "thickness": 0.004
+    }
+  ]
 }
